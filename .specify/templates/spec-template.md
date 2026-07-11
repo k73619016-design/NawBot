@@ -103,6 +103,7 @@
 - **APR-001**: Implementation MUST preserve [architecture boundary, e.g., "domain logic remains independent of transport and persistence"]
 - **APR-002**: System MUST meet [measurable performance target or "no new performance constraint applies because..."]
 - **APR-003**: Implementation MUST validate performance using [measurement method, benchmark, production signal, or manual check]
+- **APR-004**: External platform differences MUST NOT change core business rules or user-visible outcomes except where the platform capability is explicitly constrained
 
 ### Key Entities *(include if feature involves data)*
 

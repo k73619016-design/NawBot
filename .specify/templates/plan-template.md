@@ -20,6 +20,8 @@
 
 **Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]
 
+**TypeScript Strictness**: [strict compiler settings, boundary validation approach, or N/A with justification]
+
 **Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]
 
 **Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]
@@ -32,9 +34,13 @@
 
 **Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]
 
+**Edge Performance Targets**: [latency, cold start, memory, payload, and concurrency targets for edge paths or N/A]
+
 **Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]
 
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+
+**External Platform Adapters**: [ports/interfaces, adapter implementations, normalized models, and vendor APIs involved or N/A]
 
 ## Constitution Check
 
@@ -42,12 +48,15 @@
 
 - **Specification Authority**: Plan traces each technical decision to explicit spec
   requirements, acceptance scenarios, or documented assumptions.
-- **Clean Architecture Boundaries**: Responsibilities, dependency direction, and
-  integration boundaries are named with real source paths.
-- **Simple, Maintainable Code**: New abstractions, broad refactors, or complexity are
-  justified; otherwise the plan follows existing project conventions.
-- **Performance By Design**: Performance goals, constraints, and validation method are
-  measurable, or the plan explicitly states why no new constraint applies.
+- **Adapter-Based Architecture Boundaries**: Core business logic depends on
+  project-owned ports/interfaces, and external messaging platform APIs are isolated in
+  named adapter implementations.
+- **Strict TypeScript and Maintainable Code**: Strict compiler settings, explicit
+  domain/interface types, and runtime validation for external payloads are planned; any
+  unsafe casts or strictness exceptions are justified as violations.
+- **Edge Performance By Design**: Edge latency, cold-start, payload, memory, network
+  round-trip, and concurrency targets are measurable, or the plan explicitly states why
+  no edge path is affected.
 - **Verifiable Delivery**: Each user story has an independent validation path and any
   required tests/checks are identified before implementation.
 
