@@ -18,10 +18,10 @@
 
 **Purpose**: Establish `packages/shared`, `packages/db`, schema migrations, and seed data needed by all later phases.
 
-- [ ] T001 Create root workspace manifest with pnpm package filters for `apps/*` and `packages/*` in `pnpm-workspace.yaml` (Trace: plan Project Structure)
-- [ ] T002 Create root package scripts for `dev`, `test`, `typecheck`, `lint`, `db:migrate:test`, and `db:seed:test` in `package.json` (Trace: quickstart Setup)
-- [ ] T003 [P] Configure strict shared TypeScript compiler options in `tsconfig.base.json` (Trace: constitution Strict TypeScript, APR-001)
-- [ ] T004 [P] Configure shared lint and formatting rules that reject implicit `any` and unsafe boundary casts in `eslint.config.js` (Trace: constitution Strict TypeScript)
+- [x] T001 Create root workspace manifest with pnpm package filters for `apps/*` and `packages/*` in `pnpm-workspace.yaml` (Trace: plan Project Structure)
+- [x] T002 Create root package scripts for `dev`, `test`, `typecheck`, `lint`, `db:migrate:test`, and `db:seed:test` in `package.json` (Trace: quickstart Setup)
+- [x] T003 [P] Configure strict shared TypeScript compiler options in `tsconfig.base.json` (Trace: constitution Strict TypeScript, APR-001)
+- [x] T004 [P] Configure shared lint and formatting rules that reject implicit `any` and unsafe boundary casts in `eslint.config.js` (Trace: constitution Strict TypeScript)
 - [ ] T005 [P] Create package scaffold for shared schemas and IDs in `packages/shared/package.json` (Trace: plan Source Code)
 - [ ] T006 [P] Create shared TypeScript entrypoint exports in `packages/shared/src/index.ts` (Trace: plan Source Code)
 - [ ] T007 [P] Define branded ID primitives for clinic, doctor, patient, channel, slot, hold, booking, delay, standby, notification, and audit records in `packages/shared/src/ids.ts` (Trace: Data Model all entities)
