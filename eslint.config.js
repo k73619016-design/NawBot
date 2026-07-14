@@ -50,6 +50,16 @@ export default defineConfig(
     },
   },
   {
+    files: ["packages/db/scripts/**/*.mjs"],
+    extends: [tseslint.configs.disableTypeChecked],
+    languageOptions: {
+      globals: {
+        console: "readonly",
+        process: "readonly",
+      },
+    },
+  },
+  {
     files: ["packages/core/**/*.{ts,tsx}"],
     rules: {
       "@typescript-eslint/no-restricted-imports": [
